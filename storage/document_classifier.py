@@ -33,7 +33,7 @@ CLOUD_LLM_CONFIG = {
     "mode": "cloud",
     "provider": "DeepSeek",
     "base_url": "https://api.deepseek.com",
-    "api_key": "sk-4ae354108bc04a97bc3dd197f0e6cc00",
+    "api_key": os.getenv("DEEPSEEK_API_KEY", ""),  # 请通过环境变量设置
     "model": "deepseek-v4-flash",
     "max_tokens": 1024,
     "temperature": 0.3

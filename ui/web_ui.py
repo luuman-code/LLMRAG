@@ -597,7 +597,7 @@ def create_web_ui():
                             cloud_api_key = gr.Textbox(
                                 label="API Key",
                                 placeholder="sk-...",
-                                value="sk-4ae354108bc04a97bc3dd197f0e6cc00",
+                                value=None,
                                 lines=1,
                                 type="password",
                                 interactive=True
