@@ -1,0 +1,557 @@
+{
+  "metadata": {
+    "document_path": "C:\\Users\\LWB\\AppData\\Local\\Temp\\gradio\\c13cb4fb8b610780ff879d6659bbabe7756ff3992914dd071c176cce5dd6d43e\\LLMRAG项目介绍.md",
+    "document_type": ".md",
+    "chunking_strategy": "MarkdownChunkingStrategy",
+    "num_questions": 20,
+    "generated_by": "TestDatasetGenerator",
+    "llm_model": "deepseek-v4-flash",
+    "test_time": "2026-05-17 14:05:37"
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "category": "basic_info",
+      "difficulty": "easy",
+      "question_type": "factual",
+      "rag_stage": "retrieval",
+      "question": "LLMRAG项目的核心技术栈中使用的向量模型是什么？",
+      "expected_answer": "使用bge-large-zh-v1.5作为向量模型，输出1024维向量。",
+      "key_points": [
+        "bge-large-zh-v1.5",
+        "1024维",
+        "EmbeddingModel"
+      ],
+      "test_rag_aspects": [
+        "检索",
+        "粗排"
+      ],
+      "evaluation_criteria": "答案正确给出模型名称和维度，来源明确。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "bge-large-zh-v1.5",
+        "1024维",
+        "EmbeddingModel"
+      ]
+    },
+    {
+      "question_id": 2,
+      "category": "basic_info",
+      "difficulty": "easy",
+      "question_type": "factual",
+      "rag_stage": "retrieval",
+      "question": "在rag_config.py中，默认的CHUNK_SIZE是多少？",
+      "expected_answer": "默认CHUNK_SIZE = 500（字符数）。",
+      "key_points": [
+        "CHUNK_SIZE",
+        "500",
+        "文本块大小"
+      ],
+      "test_rag_aspects": [
+        "分块策略",
+        "检索"
+      ],
+      "evaluation_criteria": "正确给出数值500。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "CHUNK_SIZE = 500",
+        "分块配置",
+        "文本块大小"
+      ]
+    },
+    {
+      "question_id": 3,
+      "category": "basic_info",
+      "difficulty": "easy",
+      "question_type": "factual",
+      "rag_stage": "retrieval",
+      "question": "LLMRAG系统支持哪些文档格式？",
+      "expected_answer": "支持.pdf, .txt, .md, .docx四种格式。",
+      "key_points": [
+        "pdf",
+        "txt",
+        "md",
+        "docx"
+      ],
+      "test_rag_aspects": [
+        "文档加载",
+        "检索"
+      ],
+      "evaluation_criteria": "列出全部四种格式且无遗漏。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "支持格式: .pdf",
+        ".txt",
+        ".md",
+        ".docx"
+      ]
+    },
+    {
+      "question_id": 4,
+      "category": "basic_info",
+      "difficulty": "easy",
+      "question_type": "factual",
+      "rag_stage": "retrieval",
+      "question": "项目中使用的稀疏检索算法是什么？",
+      "expected_answer": "BM25（通过rank_bm25库实现）。",
+      "key_points": [
+        "BM25",
+        "rank_bm25",
+        "稀疏检索"
+      ],
+      "test_rag_aspects": [
+        "检索",
+        "粗排"
+      ],
+      "evaluation_criteria": "正确给出BM25和对应库名。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "BM25",
+        "rank_bm25",
+        "稀疏检索"
+      ]
+    },
+    {
+      "question_id": 5,
+      "category": "basic_info",
+      "difficulty": "easy",
+      "question_type": "factual",
+      "rag_stage": "retrieval",
+      "question": "RAGPipeline类的query方法中，HyDE自动触发开关的配置项是什么？",
+      "expected_answer": "AUTO_HYDE_ENABLED，默认值为True。",
+      "key_points": [
+        "AUTO_HYDE_ENABLED",
+        "True",
+        "HyDE自动触发"
+      ],
+      "test_rag_aspects": [
+        "HyDE策略",
+        "检索"
+      ],
+      "evaluation_criteria": "正确写出配置项名和默认值。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "AUTO_HYDE_ENABLED",
+        "True",
+        "HyDE自动触发开关"
+      ]
+    },
+    {
+      "question_id": 6,
+      "category": "topic_related",
+      "difficulty": "medium",
+      "question_type": "comprehension",
+      "rag_stage": "ranking",
+      "question": "LLMRAG系统如何实现混合检索？请简要描述流程。",
+      "expected_answer": "同时使用Dense（ChromaDB向量检索）和Sparse（BM25）两种方式，对每个查询分别检索，然后通过RRF（倒数排序融合）合并结果，去重后返回Top-K。",
+      "key_points": [
+        "Dense向量检索",
+        "Sparse BM25",
+        "RRF融合",
+        "去重"
+      ],
+      "test_rag_aspects": [
+        "检索",
+        "粗排",
+        "RRF"
+      ],
+      "evaluation_criteria": "正确描述Dense+Sparse双路检索和RRF融合步骤。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "MultiRetriever",
+        "Dense",
+        "Sparse",
+        "RRF融合"
+      ]
+    },
+    {
+      "question_id": 7,
+      "category": "topic_related",
+      "difficulty": "medium",
+      "question_type": "analysis",
+      "rag_stage": "ranking",
+      "question": "两阶段排序中的粗排和精排分别使用了什么模型或技术？",
+      "expected_answer": "粗排使用bge-reranker-base（交叉编码器）进行批量打分；精排使用LLM（qwen2.5:1.5b）进行批量Listwise排序，一次调用完成所有文档排序。",
+      "key_points": [
+        "粗排: bge-reranker-base",
+        "精排: LLM Listwise",
+        "一次调用"
+      ],
+      "test_rag_aspects": [
+        "粗排",
+        "精排",
+        "排序"
+      ],
+      "evaluation_criteria": "准确区分粗排/精排使用的模型和技术。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "bge-reranker-base",
+        "Listwise",
+        "一次LLM调用"
+      ]
+    },
+    {
+      "question_id": 8,
+      "category": "topic_related",
+      "difficulty": "medium",
+      "question_type": "comprehension",
+      "rag_stage": "generation",
+      "question": "答案生成模块AnswerGenerator有哪些输出要求？",
+      "expected_answer": "要求只基于文档回答，用[n]格式标注参考来源，如果无法回答则说明'根据现有资料无法回答'，回答要完整准确。",
+      "key_points": [
+        "只基于文档",
+        "[n]格式标注",
+        "无法回答说明"
+      ],
+      "test_rag_aspects": [
+        "生成",
+        "答案格式"
+      ],
+      "evaluation_criteria": "列出所有要求（不编造、标注来源、无法回答说明）。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "只基于文档",
+        "[n]格式",
+        "无法回答"
+      ]
+    },
+    {
+      "question_id": 9,
+      "category": "topic_related",
+      "difficulty": "medium",
+      "question_type": "analysis",
+      "rag_stage": "retrieval",
+      "question": "HyDE策略如何判断查询类型并决定是否触发？",
+      "expected_answer": "通过classify_query_type方法，用LLM判断问题是推理类(reasoning)还是事实类(factual)，若为推理类则使用HyDE生成假想文档进行检索，否则使用普通检索。",
+      "key_points": [
+        "分类推理/事实",
+        "生成假想文档",
+        "仅推理类触发"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "查询改写",
+        "检索"
+      ],
+      "evaluation_criteria": "正确描述分类逻辑和触发条件。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "classify_query_type",
+        "generate_hypothetical_doc",
+        "reasoning"
+      ]
+    },
+    {
+      "question_id": 10,
+      "category": "topic_related",
+      "difficulty": "easy",
+      "question_type": "comprehension",
+      "rag_stage": "retrieval",
+      "question": "补充检索（SupplementRetriever）的触发条件是什么？",
+      "expected_answer": "当精排后标记为has_answer=Y的文档数量小于2时触发补充检索，否则不需要。",
+      "key_points": [
+        "has_answer=Y",
+        "文档数量<2",
+        "触发补充"
+      ],
+      "test_rag_aspects": [
+        "补充检索",
+        "精排"
+      ],
+      "evaluation_criteria": "正确描述触发条件及判断规则。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "has_answer=Y",
+        "相关文档≥2",
+        "需要补充"
+      ]
+    },
+    {
+      "question_id": 11,
+      "category": "comprehensive",
+      "difficulty": "medium",
+      "question_type": "analysis",
+      "rag_stage": "ranking",
+      "question": "FineRanker的批量Listwise排序相比传统逐一点比较有什么优势？",
+      "expected_answer": "优势是只需一次LLM调用即可完成所有文档排序，大幅减少推理次数，提高效率；但受限于LLM输入长度，文档数过多时可能裁剪。",
+      "key_points": [
+        "一次LLM调用",
+        "减少推理次数",
+        "效率高",
+        "输入长度限制"
+      ],
+      "test_rag_aspects": [
+        "精排",
+        "LLM调用",
+        "排序策略"
+      ],
+      "evaluation_criteria": "分析出效率优势并指出潜在限制。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "一次LLM调用",
+        "批量Listwise",
+        "文档截断"
+      ]
+    },
+    {
+      "question_id": 12,
+      "category": "comprehensive",
+      "difficulty": "medium",
+      "question_type": "comprehension",
+      "rag_stage": "generation",
+      "question": "A/B测试框架中，测试阶段和评分阶段的执行方式是什么？为什么这样设计？",
+      "expected_answer": "测试阶段使用ThreadPoolExecutor并行执行基线和优化版本，评分阶段顺序执行。设计目的是在保证评分稳定性的同时提高测试效率，避免显存压力。",
+      "key_points": [
+        "并行测试",
+        "顺序评分",
+        "避免显存压力",
+        "提高效率"
+      ],
+      "test_rag_aspects": [
+        "A/B测试",
+        "框架设计"
+      ],
+      "evaluation_criteria": "准确描述两阶段执行方式及原因。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "并行测试",
+        "顺序评分",
+        "显存压力"
+      ]
+    },
+    {
+      "question_id": 13,
+      "category": "comprehensive",
+      "difficulty": "medium",
+      "question_type": "reasoning",
+      "rag_stage": "ranking",
+      "question": "RRF融合公式中的k值（默认60）对检索结果有什么影响？为什么选择这个值？",
+      "expected_answer": "k值越大，排名间的分数差异越小，融合结果越均衡，不同路检索的贡献更平均。默认60是经验值，平衡了密集和稀疏检索的权重。",
+      "key_points": [
+        "k越大排名差异越小",
+        "融合均衡",
+        "经验值60",
+        "平衡权重"
+      ],
+      "test_rag_aspects": [
+        "RRF",
+        "粗排",
+        "检索融合"
+      ],
+      "evaluation_criteria": "解释k值对融合的影响并提及经验值背景。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "RRF_K = 60",
+        "1/(k+rank)",
+        "RRF融合参数"
+      ]
+    },
+    {
+      "question_id": 14,
+      "category": "comprehensive",
+      "difficulty": "medium",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "当补充检索触发但无法找到更多相关文档时，对最终答案质量可能带来哪些风险？",
+      "expected_answer": "可能的风险包括引入噪声或重复文档，增加token消耗但不提高信息量，甚至可能导致LLM混淆而产生不准确回答或幻觉。",
+      "key_points": [
+        "引入噪声",
+        "token消耗增加",
+        "可能导致幻觉",
+        "无实质提升"
+      ],
+      "test_rag_aspects": [
+        "补充检索",
+        "生成",
+        "副作用"
+      ],
+      "evaluation_criteria": "列出至少两个具体风险并解释。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "supplement_triggered",
+        "过度触发",
+        "异常告警"
+      ]
+    },
+    {
+      "question_id": 15,
+      "category": "comprehensive",
+      "difficulty": "medium",
+      "question_type": "evaluation",
+      "rag_stage": "generation",
+      "question": "从测试工程师角度，评估HyDE自动触发机制的有效性应从哪些维度进行？",
+      "expected_answer": "应评估HyDE分类准确率(hyde_accuracy)、对检索召回率的影响、对最终答案质量的提升效果、额外增加的延迟以及资源消耗。",
+      "key_points": [
+        "分类准确率",
+        "检索召回率",
+        "答案质量",
+        "额外延迟"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "机制评估",
+        "维度分析"
+      ],
+      "evaluation_criteria": "提出至少三个合理评估维度。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "hyde_accuracy",
+        "分类准确率",
+        "检索召回率"
+      ]
+    },
+    {
+      "question_id": 16,
+      "category": "comprehensive",
+      "difficulty": "medium",
+      "question_type": "analysis",
+      "rag_stage": "retrieval",
+      "question": "查询重写模块要求必须包含原始查询，为什么？如果只用改写后的查询可能有什么问题？",
+      "expected_answer": "必须包含原始查询以保证语义不丢失，改写可能引入偏差或遗漏关键信息。只用改写后查询可能导致检索不到原始意图相关的内容。",
+      "key_points": [
+        "保留原始语义",
+        "防止偏差",
+        "避免遗漏关键信息"
+      ],
+      "test_rag_aspects": [
+        "查询重写",
+        "检索",
+        "查询扩展"
+      ],
+      "evaluation_criteria": "解释保留原始查询的必要性及风险。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "必须包含原始查询",
+        "查询变体",
+        "语义一致"
+      ]
+    },
+    {
+      "question_id": 17,
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "reasoning",
+      "rag_stage": "ranking",
+      "question": "为什么精排阶段选择Listwise排序而不是Pointwise或Pairwise？分析其优势和潜在问题。",
+      "expected_answer": "Listwise一次性考虑所有文档的全局排序，效率高（一次LLM调用），且能利用文档间对比信息。潜在问题是LLM输入长度限制文档数量，且排序结果可能受prompt顺序影响。",
+      "key_points": [
+        "全局排序",
+        "一次调用效率高",
+        "输入长度限制",
+        "顺序敏感"
+      ],
+      "test_rag_aspects": [
+        "精排",
+        "排序策略",
+        "LLM调用"
+      ],
+      "evaluation_criteria": "分析出Listwise至少一个优势和一个劣势。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": true,
+      "expected_has_answer_content": [
+        "Listwise",
+        "一次LLM调用",
+        "排序"
+      ]
+    },
+    {
+      "question_id": 18,
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "分析为什么LLMRAG项目选择bge-large-zh-v1.5作为Embedding模型？可能考虑了哪些因素？",
+      "expected_answer": "可能原因：1024维向量在中文语义理解表现良好；与bge-reranker-base同体系兼容性好；模型大小适中，平衡性能和资源消耗。",
+      "key_points": [
+        "1024维",
+        "中文优化",
+        "兼容性",
+        "性能平衡"
+      ],
+      "test_rag_aspects": [
+        "模型选择",
+        "Embedding",
+        "检索"
+      ],
+      "evaluation_criteria": "至少给出两个合理的技术或兼容性理由。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": true,
+      "expected_has_answer_content": [
+        "bge-large-zh-v1.5",
+        "1024维",
+        "中文"
+      ]
+    },
+    {
+      "question_id": 19,
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "evaluation",
+      "rag_stage": "generation",
+      "question": "对照文档中的副作用监控指标，评估当前补充检索机制可能存在的风险和优化方向。",
+      "expected_answer": "风险：过度触发导致资源浪费和噪声；优化方向：调整触发阈值（如提高MIN_RELEVANCE_SCORE），对补充结果进行二次过滤，监控supplement_over_trigger_rate。",
+      "key_points": [
+        "过度触发风险",
+        "调整阈值",
+        "二次过滤",
+        "监控指标"
+      ],
+      "test_rag_aspects": [
+        "副作用监控",
+        "补充检索",
+        "优化建议"
+      ],
+      "evaluation_criteria": "指出至少一种风险并给出具体优化建议。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": true,
+      "expected_has_answer_content": [
+        "supplement_triggered_rate",
+        "over_trigger",
+        "异常告警"
+      ]
+    },
+    {
+      "question_id": 20,
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "evaluation",
+      "rag_stage": "ranking",
+      "question": "在A/B测试框架中，使用Cohen's d效应量和95%置信区间评估差异有什么意义？",
+      "expected_answer": "Cohen's d量化实际差异大小（小/中/大效应），95%置信区间提供统计可靠性范围，两者结合能判断优化是否有实际意义且统计显著。",
+      "key_points": [
+        "Cohen's d量化效应",
+        "置信区间表示可靠性",
+        "实际意义+统计显著性"
+      ],
+      "test_rag_aspects": [
+        "A/B测试",
+        "统计评估",
+        "排序对比"
+      ],
+      "evaluation_criteria": "正确解释两种方法各自的作用和互补性。",
+      "expected_hyde_trigger": false,
+      "expected_supplement_trigger": true,
+      "expected_has_answer_content": [
+        "Cohen's d",
+        "95%置信区间",
+        "统计显著性"
+      ]
+    }
+  ]
+}

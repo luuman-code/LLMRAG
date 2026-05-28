@@ -1,0 +1,554 @@
+{
+  "metadata": {
+    "document_path": "C:\\Users\\LWB\\AppData\\Local\\Temp\\gradio\\26f826d4d2babdc87b11d354c4e381a2461ba4012cd3a09c4d7fc9c282e7b78e\\数据结构课程设计要求与选题.docx",
+    "document_type": ".docx",
+    "chunking_strategy": "WordChunkingStrategy",
+    "num_questions": 20,
+    "focus": "hyde",
+    "generated_by": "TestDatasetGenerator",
+    "llm_model": "deepseek-v4-flash",
+    "test_time": "2026-05-15 16:20:18"
+  },
+  "questions": [
+    {
+      "question_id": "HYDE_001",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "为什么课程设计报告中明确要求‘请勿堆砌各种煽情语句’，并列举了反面示例？这一要求反映了课程设计在培养学生哪些方面的能力上存在怎样的教学理念？",
+      "expected_answer": "为了避免学生用空洞的情感描述替代专业分析和反思，强调课程设计报告应注重技术内容、逻辑分析和客观总结。反映了培养学生严谨、客观、专业的工程文档写作能力，以及科学的工作作风。",
+      "key_points": [
+        "反对堆砌情感描述",
+        "强调技术内容与客观分析",
+        "培养严谨的科学作风"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "答案需点明教学意图（培养专业文档能力、科学作风），并引用文档中关于报告内容的七个部分及反面示例的上下文。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "课程设计报告",
+        "煽情语句",
+        "科学作风"
+      ]
+    },
+    {
+      "question_id": "HYDE_002",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "在题目2（一元稀疏多项式计算器）中，基本要求规定输出形式为整数序列，而选做内容要求输出为类数学表达式（如 -3x^8+6x^3-18）。这种从简化输出到自然表达式的进阶设计，可能基于哪些教学考量？",
+      "expected_answer": "一方面通过简化输出降低入门难度，让学生专注于核心数据结构（链表）和算法（多项式加减）；另一方面通过类数学表达式提升用户友好度和综合能力，涉及字符串处理、格式控制以及更复杂的逻辑判断。体现了循序渐进的教学原则。",
+      "key_points": [
+        "降低入门难度",
+        "进阶综合能力",
+        "循序渐进"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需分析两种输出形式的差异及其对应的教学目的，引用文档中的基本要求与选做内容。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "基本要求",
+        "选做内容",
+        "循序渐进"
+      ]
+    },
+    {
+      "question_id": "HYDE_003",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "factual_boundary",
+      "rag_stage": "generation",
+      "question": "题目6（电梯模拟）中，电梯下降一层所需时间（61+23t）比上升一层（51+14t）更长，且下降的减速时间也长于上升。这种设计可能模拟了现实中的什么物理特性？对整体模拟结果会有哪些影响？",
+      "expected_answer": "模拟电梯下降时由于重力加速更易超速，制动距离更长，因此需要更长的减速时间和运行时间。影响包括：下降方向的多层移动会消耗更多模拟时间，导致电梯响应请求的整体效率、乘客等待时间等模拟指标产生偏差。",
+      "key_points": [
+        "物理特性：重力/制动",
+        "下降时间更长",
+        "模拟结果影响"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需合理解释时间差异的物理原因，并关联到模拟系统的行为。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "下降时间",
+        "上升时间",
+        "重力"
+      ]
+    },
+    {
+      "question_id": "HYDE_004",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "为什么题目4（银行业务模拟）中特别强调‘任何时刻都只开一个窗口’，即使银行有两个服务窗口？这种设计对模拟模型的复杂度有何影响？",
+      "expected_answer": "为了简化模拟逻辑，避免多窗口并发带来的资源竞争和同步问题，同时使得事件驱动模拟更易实现，重点关注排队策略和资金变化。影响：减少了并行处理的复杂性，但可能偏离真实银行服务场景。",
+      "key_points": [
+        "简化模拟逻辑",
+        "避免并发复杂性",
+        "事件驱动模拟的核心"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需说明单窗口设计的目的及其对模拟实现的影响。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "只开一个窗口",
+        "事件驱动",
+        "简化"
+      ]
+    },
+    {
+      "question_id": "HYDE_005",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "factual_boundary",
+      "rag_stage": "generation",
+      "question": "题目11（多关键字排序）要求在比较两种排序策略（稳定内部排序 vs 分配收集方法）时需要‘综合比较’但并未给出具体比较指标。如果让你设计比较方案，你认为应选取哪些指标才能全面评估两种策略的优劣？文档中隐含了什么提示？",
+      "expected_answer": "应比较时间开销、空间开销、稳定性、算法实现难度等。文档提示：测试数据由随机数生成器生成，且用到5至8组数据，并且关键字的取值范围为0至100（影响分配时的链表数量）。这些细节暗示了数据特征对策略性能的影响。",
+      "key_points": [
+        "时间/空间开销",
+        "随机数据生成",
+        "关键字范围影响"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需从文档中提取隐含信息，并设计合理的比较指标。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "比较指标",
+        "随机数",
+        "关键字范围0~100"
+      ]
+    },
+    {
+      "question_id": "HYDE_006",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "题目8（最小生成树问题）中，实现提示提到‘为了便于选择权值最小的边，此题的存储结构既不选用邻接矩阵的数组表示法，也不选用邻接表，而是以存储边(带权)的数组表示图’。请分析为什么这种存储结构更适合克鲁斯卡尔算法？",
+      "expected_answer": "克鲁斯卡尔算法的核心是每次选择权值最小的边，并对边进行排序。存储边的数组可以直接方便地按权值排序，同时检查边的两个顶点是否属于同一连通分量时，利用并查集可高效处理。邻接矩阵或邻接表则需要额外的步骤提取所有边，效率较低。",
+      "key_points": [
+        "存储边数组便于排序",
+        "克鲁斯卡尔算法核心",
+        "并查集配合"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需解释算法需求与存储结构之间的匹配关系。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "克鲁斯卡尔",
+        "边数组",
+        "排序"
+      ]
+    },
+    {
+      "question_id": "HYDE_007",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "在课程设计概述中，作者提出‘题目设计得非常详细’会不会限制想象力？随后辩解称‘软件发展的一条历史经验就是要限制程序设计者在某些方面的创造性’。请说明这种‘适度限制创造性’在数据结构课程设计中的具体体现，并分析其合理性。",
+      "expected_answer": "具体体现：题目给出了明确的问题描述、基本要求、测试数据、实现提示和选做内容，限定了数据结构和算法方向，避免学生走入弯路。合理性在于：让学生在有限时间内掌握核心数据结构和基本技能，集中创造力于关键环节（如算法优化、界面设计），符合工程教育的规律。",
+      "key_points": [
+        "详细题目设计限制了自由度",
+        "集中创造力于关键环节",
+        "工程教育规律"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需引用文档中的原话并分析其教学意义。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "限制创造性",
+        "实现提示",
+        "工程习惯"
+      ]
+    },
+    {
+      "question_id": "HYDE_008",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "factual_boundary",
+      "rag_stage": "generation",
+      "question": "题目12（平衡二叉树操作的演示）中，选做内容包含合并两棵平衡二叉树以及分裂操作。这些操作在教科书中通常不常见。请根据你对平衡二叉树的理解，推测实现合并和分裂可能需要哪些额外的数据结构或算法支撑？",
+      "expected_answer": "合并可能需要对两棵树的中序遍历序列进行合并，然后重新构建平衡二叉树；或利用旋转操作逐步调整。分裂需要依据关键字x将树切分成两棵，可能涉及中序遍历分割或递归分裂后调整平衡。可能需要使用辅助栈或递归算法，以及额外的平衡调整策略。",
+      "key_points": [
+        "中序遍历合并",
+        "旋转调整",
+        "递归分裂"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "答案应基于平衡二叉树原理合理推测，无需文档直接提及。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "合并",
+        "分裂",
+        "平衡调整"
+      ]
+    },
+    {
+      "question_id": "HYDE_009",
+      "category": "advanced",
+      "difficulty": "medium",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "为什么题目9（表达式类型的实现）中，要求用后根遍历次序对表达式求值，而不是前序或中序？请结合表达式树的性质说明。",
+      "expected_answer": "后根遍历（左-右-根）先处理左右子树（即操作数），再处理根节点（运算符），符合后缀表达式求值的逻辑，可以自然地利用栈进行计算。前序遍历得到的是前缀表达式，不适合直接求值；中序遍历得到中缀表达式，需要括号处理优先级。",
+      "key_points": [
+        "后根遍历对应后缀表达式",
+        "栈求值方便",
+        "其他遍历不适合"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需解释后根遍历与表达式求值的匹配关系。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "后根遍历",
+        "后缀表达式",
+        "栈"
+      ]
+    },
+    {
+      "question_id": "HYDE_010",
+      "category": "advanced",
+      "difficulty": "medium",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "题目3（池塘夜降彩色雨）中，每个雨点的存在周期分为三个阶段。请分析为什么要在程序中预置下一个雨点的发生时间，而不是等当前雨点全部结束后再生成新雨点？",
+      "expected_answer": "为了模拟真实场景中多个雨点同时存在、独立演化的效果。如果等一个雨点完全结束再生成下一个，演示画面会稀疏且不自然。预置生成时间可以实现错时发生、多雨点共存，增加视觉丰富度和随机性。",
+      "key_points": [
+        "模拟多雨点共存",
+        "实现随机性",
+        "增加画面效果"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需从模拟真实性和程序设计角度解释。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "预置",
+        "多雨点",
+        "随机确定"
+      ]
+    },
+    {
+      "question_id": "HYDE_011",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "factual_boundary",
+      "rag_stage": "generation",
+      "question": "题目16（图书管理）要求用B树（2-3树）对书号建立索引。文档中提示‘只要算法对2-3树适用即可，不必追求高阶B树也适用的删除算法’。请问这种限制可能出于哪些教学或技术上的考虑？",
+      "expected_answer": "教学上：2-3树是B树的最简单形式，便于学生理解和实现插入删除的基本原理，避免高阶B树的复杂分裂合并细节。技术上：2-3树的删除算法相对简单，容易确保正确性，适合课程设计的有限时间。",
+      "key_points": [
+        "简化教学难度",
+        "2-3树是最简单B树",
+        "有限时间保证"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需结合教学目标和算法复杂度进行分析。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "2-3树",
+        "删除算法",
+        "教学考虑"
+      ]
+    },
+    {
+      "question_id": "HYDE_012",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "在课程设计步骤中，强调‘上机准备和静态检查’是提高效率的关键。文档提到‘磨刀不误砍柴工’。请分析静态检查（代码走查）相比直接上机动态调试，在发现哪类错误方面更有优势？",
+      "expected_answer": "静态检查可以发现问题如：逻辑结构错误、变量未初始化、数组越界、死循环等需要整体理解程序逻辑的问题，而不依赖输入数据。动态调试往往需要设计特定测试用例才能触发某些错误，静态检查能更早发现设计层面的缺陷。",
+      "key_points": [
+        "逻辑结构错误",
+        "变量初始化",
+        "设计缺陷"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需对比静态检查与动态调试的不同优势。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "静态检查",
+        "逻辑错误",
+        "提高效率"
+      ]
+    },
+    {
+      "question_id": "HYDE_013",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "factual_boundary",
+      "rag_stage": "generation",
+      "question": "题目13（教学计划编制问题）要求允许用户指定两种编排策略之一。文档未详细说明这两种策略的算法实现差异。请根据‘学习负担尽量均匀’和‘集中在前几个学期’的描述，推测两种策略在拓扑排序基础上需要怎样的调整？",
+      "expected_answer": "策略一（负担均匀）：在拓扑排序基础上，需要平衡每学期学分数，可能采用贪心算法分配课程时考虑学分约束，尽量使各学期学分接近。策略二（集中前几个学期）：优先将课程安排到前面的学期，只要满足先修关系且不超学分上限，尽可能早地排课。",
+      "key_points": [
+        "拓扑排序为基础",
+        "学期学分平衡",
+        "尽早安排"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需基于算法知识推测，文档仅提供策略描述。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "拓扑排序",
+        "负担均匀",
+        "集中前期"
+      ]
+    },
+    {
+      "question_id": "HYDE_014",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "为什么题目5（航空客运订票系统）中已订票客户的线性表需要按客户姓名有序？这种排序要求对于订票和退票业务的具体操作（如查找、插入、删除）有何好处？",
+      "expected_answer": "按姓名有序可以支持二分查找（或折半查找），提高根据客户姓名查找订票记录的效率。在退票时，需要查询该航班是否有人排队候补，若按姓名有序，在遍历候补队列时也便于按顺序处理。同时，插入新记录时维护有序性虽增加开销，但整体上查找效率更高。",
+      "key_points": [
+        "按姓名有序利于查找",
+        "提高退票处理效率",
+        "排序与插入权衡"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需结合数据结构知识分析有序性对操作的影响。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "按姓名有序",
+        "查找效率",
+        "退票"
+      ]
+    },
+    {
+      "question_id": "HYDE_015",
+      "category": "advanced",
+      "difficulty": "medium",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "题目10（内部排序算法比较）中，要求记录关键字比较次数和移动次数。为什么选择这两个指标而不单用执行时间？文档中提到的‘正序、逆序、不同乱序’的数据对比较次数和移动次数的影响有何不同？",
+      "expected_answer": "执行时间受硬件、操作系统等外部因素影响，不稳定；比较次数和移动次数是算法本身的固有属性，能更客观反映算法效率。正序数据下，直接插入排序比较次数少；逆序下，比较次数多；乱序程度影响排序算法的比较和移动次数波动。",
+      "key_points": [
+        "客观反映算法效率",
+        "避免硬件干扰",
+        "数据分布影响显著"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需解释选择原因，并举例说明数据特征的影响。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "比较次数",
+        "移动次数",
+        "正序逆序"
+      ]
+    },
+    {
+      "question_id": "HYDE_016",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "factual_boundary",
+      "rag_stage": "generation",
+      "question": "题目14（校园导游咨询）基本要求中提及‘任意景点间的最短简单路径’，但选做内容包含‘求任意两个景点之间的所有路径’。在无向网中，所有路径的数量可能呈指数级增长。请问在实际设计时应该如何处理这种指数爆炸问题？文档是否提供了线索？",
+      "expected_answer": "文档未直接提供处理方法。实际设计时，需要限制路径长度或采用回溯剪枝，避免穷举所有可能。可以设置最大深度或使用分支限界法。选做内容旨在挑战学生的算法设计能力，但不需要所有路径输出（可限制数量或长度）。",
+      "key_points": [
+        "指数级增长",
+        "剪枝限制",
+        "算法挑战"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需指出问题并给出合理解决思路，文档仅提到功能描述。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "所有路径",
+        "剪枝",
+        "指数"
+      ]
+    },
+    {
+      "question_id": "HYDE_017",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "在题目15（全国交通咨询模拟）中，要求‘全程只考虑一种交通工具’。为什么这样限制？如果允许多种交通工具混合使用（如先乘火车再转飞机），算法复杂度会有何变化？",
+      "expected_answer": "限制一种交通工具降低了问题复杂度，只需在一个图中应用最短路径算法（如Dijkstra）即可。如果允许多种交通工具混合，则需要在多层图上建模（不同交通方式视为不同层或不同边属性），中转站时需要换乘时间，算法复杂度显著增加。",
+      "key_points": [
+        "降低复杂度",
+        "单一图最短路径",
+        "多层图换乘"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需对比两种场景的算法难度。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "一种交通工具",
+        "最短路径",
+        "复杂度"
+      ]
+    },
+    {
+      "question_id": "HYDE_018",
+      "category": "advanced",
+      "difficulty": "medium",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "题目1（长整数四则运算）中，实现提示建议每个结点存储不超过9999的非负整数，并把整个链表视为万进制数。为什么选择万进制而不是10进制或更大的进制（如32768进制）？",
+      "expected_answer": "万进制（每位0-9999）便于十进制展示（每四位一组用逗号分隔），且每个结点中存储的数字不超过32767（16位有符号整数最大值），加法运算不会溢出。若采用32768进制，十进制与32768进制转换繁琐；若采用10进制则每个结点只存一位，链表过长，效率低。",
+      "key_points": [
+        "便于转换显示",
+        "不溢出",
+        "效率折中"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需对比不同进制优缺点，引用文档中关于输入输出格式和整数范围的内容。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "万进制",
+        "四位一组",
+        "32767"
+      ]
+    },
+    {
+      "question_id": "HYDE_019",
+      "category": "advanced",
+      "difficulty": "hard",
+      "question_type": "factual_boundary",
+      "rag_stage": "generation",
+      "question": "题目7（哈希表设计）要求平均查找长度不超过2，且使用伪随机探测再散列法。伪随机探测法相对于线性探测法，在避免‘聚集’方面有何优势？文档中提到的‘自行构造随机函数并调整均匀’意味着什么？",
+      "expected_answer": "伪随机探测通过随机跳跃地址，减少了线性探测产生的‘一次聚集’现象，使关键字分布更均匀。调整随机函数均匀性是为了保证探测序列能覆盖整个哈希表，避免循环或部分区域无法访问。",
+      "key_points": [
+        "减少聚集",
+        "随机跳跃",
+        "均匀分布"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需解释伪随机探测原理及其对平均查找长度的影响。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "伪随机探测",
+        "聚集",
+        "均匀"
+      ]
+    },
+    {
+      "question_id": "HYDE_020",
+      "category": "advanced",
+      "difficulty": "medium",
+      "question_type": "reasoning",
+      "rag_stage": "generation",
+      "question": "课程设计考核评分标准中规定‘只完成基本内容者，成绩至高为良’，鼓励完成选做内容以获得优。请分析这种评分设计对于学生选题和投入精力的导向作用是什么？",
+      "expected_answer": "鼓励学生在完成基本要求基础上，进一步探索选做内容，拓展能力。同时避免学生仅追求及格而只做最低要求。导向作用：促使学生根据自身能力挑战更高难度，同时为课程设计评分提供了客观的区分标准。",
+      "key_points": [
+        "鼓励深入探索",
+        "区分成绩等级",
+        "拓展能力"
+      ],
+      "test_rag_aspects": [
+        "HyDE",
+        "检索",
+        "答案生成"
+      ],
+      "evaluation_criteria": "需说明评分标准如何激励学生。",
+      "expected_hyde_trigger": true,
+      "expected_supplement_trigger": false,
+      "expected_has_answer_content": [
+        "基本内容",
+        "选做内容",
+        "成绩优"
+      ]
+    }
+  ]
+}

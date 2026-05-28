@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# Data and logs
+data/docs/*
+!data/docs/.gitkeep
+data/chroma_db/
+logs/*.log
+*.log
+
+# Model caches (large files)
+models/*/cache/
+*.model
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Issue reports
+issue/
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+nul
+retrieval_log.json
+
+# Test outputs
+testRAG/results/
+testRAG/scores/
+testRAG/reports/
+testRAG/llm_requests/
